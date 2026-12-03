@@ -1,0 +1,27 @@
+{
+  "name": "dalamudplugins",
+  "version": "1.0.0",
+  "description": "一個由**u86cd**維護的衛月倉庫",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "node build.mjs",
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/u86cd/DalamudPlugins.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/u86cd/DalamudPlugins/issues"
+  },
+  "homepage": "https://github.com/u86cd/DalamudPlugins#readme",
+  "devDependencies": {
+    "wrangler": "^4.170.0"
+  }
+}
